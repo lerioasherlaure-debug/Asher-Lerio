@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asher L. Lerio — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="motion.css">
+</head>
+<body>
+<div class="loader" aria-hidden="true"><span>Asher</span></div>
+
+<header class="nav">
+  <a href="#home" class="logo">asher.</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#education">Education</a>
+    <a href="#contact" class="pill">Contact me</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <img class="deco corner" src="assets/corner.png" alt="" data-depth="14">
+  <img class="deco lines" src="assets/lines.png" alt="" data-depth="-22">
+  <img class="deco shape" src="assets/shape-white.png" alt="" data-depth="30">
+  <img class="deco wash" src="assets/bg-white.png" alt="">
+
+  <div class="hero-top">
+    <h1 class="mega" aria-label="Asher Lerio">
+      <span class="row"><span class="word">ASHER</span></span>
+      <span class="row r2"><span class="word thin">LERIO</span></span>
+    </h1>
+    <figure class="photo" data-depth="-10">
+      <div class="frame">
+        <img src="assets/photo.png" alt="Portrait of Asher L. Lerio" onerror="this.remove()">
+        <span class="initials">AL</span>
+      </div>
+      <figcaption>Aspiring seafarer</figcaption>
+    </figure>
+  </div>
+
+  <div class="hero-copy">
+    <p>IT student from Mambusao, Capiz, building a career at sea through discipline, teamwork and a willingness to learn.</p>
+    <a class="cta" href="#about">Read my story</a>
+  </div>
+  <div class="badge"><b>Open to</b> entry-level seaman roles</div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>SQL</span><span>Git &amp; GitHub</span>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <h2 class="reveal">Ready to learn,<br>ready to sail.</h2>
+  <div class="cols reveal">
+    <p>I'm a Bachelor of Science in Information Technology student looking for an entry-level seaman position. I work well in a team, pick things up quickly, and communicate clearly.</p>
+    <p>I also have a basic foundation in web design, which is how this page came to be. I want to build a career at sea, and I'm ready to learn on the job.</p>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <img class="deco lines2" src="assets/lines.png" alt="">
+  <h2 class="reveal">Skills</h2>
+  <ul class="skill-list"><li class="reveal" tabindex="0" role="button" aria-expanded="false"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"/></svg>HTML</h3><p>Structuring clean, readable web pages.</p></li><li class="reveal" tabindex="0" role="button" aria-expanded="false"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4c-2 0-3 1-3 3v2c0 1-1 2-2 3 1 1 2 2 2 3v2c0 2 1 3 3 3M16 4c2 0 3 1 3 3v2c0 1 1 2 2 3-1 1-2 2-2 3v2c0 2-1 3-3 3"/></svg>CSS</h3><p>Styling layouts that fit any screen.</p></li><li class="reveal" tabindex="0" role="button" aria-expanded="false"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><text x="12" y="15.6" text-anchor="middle">JS</text></svg>JavaScript</h3><p>Adding interaction to web pages.</p></li><li class="reveal" tabindex="0" role="button" aria-expanded="false"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><text x="12" y="15.6" text-anchor="middle">Py</text></svg>Python</h3><p>Writing simple programs and scripts.</p></li><li class="reveal" tabindex="0" role="button" aria-expanded="false"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg>SQL</h3><p>Storing and querying data in databases.</p></li><li class="reveal" tabindex="0" role="button" aria-expanded="false"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="8" r="2.2"/><path d="M6 7.2v9.6M18 10.2c0 5-12 3-12 6.6"/></svg>Git &amp; GitHub</h3><p>Tracking changes and sharing code.</p></li></ul>
+</section>
+
+<section class="work" id="work">
+  <h2 class="reveal">Website<br>UI work</h2>
+  <p class="work-intro reveal">Interface screens from Mosbak Store, an inventory and sales system for a sari-sari store. Click a screen to view it larger.</p>
+  <div class="work-grid reveal">
+      <figure tabindex="0" role="button" data-title="Mosbak Store: Analytics dashboard" aria-label="Open: Analytics dashboard"><img src="assets/work/mosbak-01-s.webp" data-full="assets/work/mosbak-01.webp" width="720" height="341" loading="lazy" decoding="async" alt="Mosbak Store screen: Analytics dashboard"><figcaption>Analytics dashboard</figcaption></figure>
+      <figure tabindex="0" role="button" data-title="Mosbak Store: Products table" aria-label="Open: Products table"><img src="assets/work/mosbak-02-s.webp" data-full="assets/work/mosbak-02.webp" width="720" height="380" loading="lazy" decoding="async" alt="Mosbak Store screen: Products table"><figcaption>Products table</figcaption></figure>
+      <figure tabindex="0" role="button" data-title="Mosbak Store: Product search and profit view" aria-label="Open: Product search and profit view"><img src="assets/work/mosbak-03-s.webp" data-full="assets/work/mosbak-03.webp" width="720" height="358" loading="lazy" decoding="async" alt="Mosbak Store screen: Product search and profit view"><figcaption>Product search and profit view</figcaption></figure>
+      <figure tabindex="0" role="button" data-title="Mosbak Store: Dashboard home" aria-label="Open: Dashboard home"><img src="assets/work/mosbak-04-s.webp" data-full="assets/work/mosbak-04.webp" width="720" height="338" loading="lazy" decoding="async" alt="Mosbak Store screen: Dashboard home"><figcaption>Dashboard home</figcaption></figure>
+      <figure tabindex="0" role="button" data-title="Mosbak Store: Top sellers and low stock" aria-label="Open: Top sellers and low stock"><img src="assets/work/mosbak-05-s.webp" data-full="assets/work/mosbak-05.webp" width="720" height="329" loading="lazy" decoding="async" alt="Mosbak Store screen: Top sellers and low stock"><figcaption>Top sellers and low stock</figcaption></figure>
+  </div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+  <div class="lb-bg"></div>
+  <figure class="lb-stage"><img id="lb-img" alt=""><figcaption><b id="lb-title"></b><small id="lb-count"></small></figcaption></figure>
+  <button class="lb-x" aria-label="Close">×</button><button class="lb-n prev" aria-label="Previous">‹</button><button class="lb-n next" aria-label="Next">›</button>
+</div>
+<div id="bar"></div>
+
+<section class="edu" id="education">
+  <h2 class="reveal">Education</h2>
+  <div class="timeline">
+    <article class="reveal">
+      <time>In progress</time>
+      <h3>BS Information Technology</h3>
+      <p>Filamer Christian University, Roxas City<br>3rd year</p>
+    </article>
+    <article class="reveal">
+      <time>Graduated 2024</time>
+      <h3>High School</h3>
+      <p>Vicente Andaya National High School</p>
+    </article>
+    <article class="reveal">
+      <time>Experience</time>
+      <h3>Just getting started</h3>
+      <p>No formal work experience yet. Open to entry-level training and on-the-job learning.</p>
+    </article>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <img class="deco shape2" src="assets/shape-white.png" alt="">
+  <h2 class="reveal">Let's<br>talk.</h2>
+  <div class="cards reveal">
+    <a class="card" id="c-phone" href="#" data-copy><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg><span class="lbl">Phone</span><span class="val"></span><em>Tap to call</em></a>
+    <a class="card" id="c-mail" href="#"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.5 7v1.6l7.5 5.2 7.5-5.2V7z"/></svg><span class="lbl">Gmail</span><span class="val"></span><em>Send an email</em></a>
+    <a class="card" id="c-fb" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.95.4-1.7 1.8-1.7H17V3.8A22 22 0 0 0 14.6 3.6c-2.5 0-4.1 1.5-4.1 4.2v2.7H7.7v3.3h2.8V22z"/></svg><span class="lbl">Facebook</span><span class="val"></span><em>Open profile</em></a>
+    <a class="card" id="c-ig" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.2 5.8a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg><span class="lbl">Instagram</span><span class="val"></span><em>Open profile</em></a>
+    <a class="card" id="c-map" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span class="lbl">Location</span><span class="val"></span><em>View on map</em></a>
+    
+  </div>
+  <p class="hint">Click a card to open it. Phone and details can be copied.</p>
+  </section>
+</main>
+
+<div class="toast" role="status"></div>
+<footer><span>© 2026 Asher L. Lerio</span><a href="#home">Back to top</a></footer>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
